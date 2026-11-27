@@ -1,0 +1,11 @@
+#:schema node_modules/wrangler/config-schema.json
+name = "vz-ai"
+compatibility_date = "2025-01-01"
+pages_build_output_dir = "dist"
+
+[vars]
+APP_DOMAIN = "ai.vz.gay"
+CHAT_SUBDOMAIN = "chat.ai.vz.gay"
+ECOSYSTEM_DOMAIN = "vz.gay"
+ACCOUNT_DASHBOARD_URL = "https://myaccount.vz.gay"
+SPONSOR_DOMAIN = "jajanserver.com"
